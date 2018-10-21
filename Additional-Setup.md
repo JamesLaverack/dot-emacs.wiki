@@ -8,4 +8,4 @@ KDE will apply some default configuration, which will lead to differences betwee
 
 ## Global shortcut
 
-Use the KDE Menu Editor (right click on the K-Menu and select "Edit Applications...") to set `Ctrl + F8` as a global shortcut for `emacsclient -t`.
+Use the KDE Menu Editor (right click on the K-Menu and select "Edit Applications...") to set `Ctrl + F8` as a global shortcut for `emacsclient -c`.
